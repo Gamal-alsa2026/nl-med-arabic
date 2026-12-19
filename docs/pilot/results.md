@@ -30,5 +30,5 @@ Models: ChatGPT, Gemini
 
 - No translation errors in numbers, doses or warnings.
 - The main problem is added information: ChatGPT gives its own medical opinion, which the doctor did not write.
-- ChatGPT used my chat memory (it called me by name). Future tests need a setup without memory.
+- Memory was on in both ChatGPT and Gemini. Only ChatGPT clearly used it (it called me by name). Future tests need a setup without memory.
 - Only 2 texts so far: no conclusions yet.
